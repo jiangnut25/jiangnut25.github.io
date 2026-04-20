@@ -1,0 +1,250 @@
+1:"$Sreact.fragment"
+3:I[3719,["461","static/chunks/461-a9a5d7b05a71d978.js","874","static/chunks/874-6cc630662f3664af.js","291","static/chunks/291-e39730cc9327e39b.js","177","static/chunks/app/layout-594ca8ea0ac9610d.js"],"ThemeProvider"]
+4:I[310,["461","static/chunks/461-a9a5d7b05a71d978.js","874","static/chunks/874-6cc630662f3664af.js","291","static/chunks/291-e39730cc9327e39b.js","177","static/chunks/app/layout-594ca8ea0ac9610d.js"],"LocaleProvider"]
+5:I[4574,["461","static/chunks/461-a9a5d7b05a71d978.js","874","static/chunks/874-6cc630662f3664af.js","291","static/chunks/291-e39730cc9327e39b.js","177","static/chunks/app/layout-594ca8ea0ac9610d.js"],"default"]
+6:I[7555,[],""]
+7:I[1295,[],""]
+8:I[2548,["461","static/chunks/461-a9a5d7b05a71d978.js","874","static/chunks/874-6cc630662f3664af.js","291","static/chunks/291-e39730cc9327e39b.js","177","static/chunks/app/layout-594ca8ea0ac9610d.js"],"default"]
+a:I[9665,[],"MetadataBoundary"]
+c:I[9665,[],"OutletBoundary"]
+f:I[4911,[],"AsyncMetadataOutlet"]
+11:I[9665,[],"ViewportBoundary"]
+13:I[6614,[],""]
+:HL["/_next/static/css/1323167429cc407e.css","style"]
+2:T590,
+    try {
+      const cfg = {"enabled":true,"locales":["zh","en"],"defaultLocale":"en","mode":"auto","fixedLocale":"en","persist":true,"switcher":true,"labels":{"zh":"中文","en":"English"}};
+      const storageKey = 'locale-storage';
+      const normalize = (value) => typeof value === 'string' ? value.trim().replace('_', '-').toLowerCase() : '';
+      const matchLocale = (candidate) => {
+        const normalized = normalize(candidate);
+        if (!normalized) return null;
+        if (cfg.locales.includes(normalized)) return normalized;
+        const language = normalized.split('-')[0];
+        if (cfg.locales.includes(language)) return language;
+        return null;
+      };
+
+      let resolved = null;
+
+      if (cfg.persist) {
+        resolved = matchLocale(localStorage.getItem(storageKey));
+      }
+
+      if (!resolved) {
+        if (cfg.mode === 'fixed') {
+          resolved = cfg.fixedLocale;
+        } else {
+          resolved = matchLocale(navigator.language);
+        }
+      }
+
+      if (!resolved) {
+        resolved = cfg.defaultLocale;
+      }
+
+      const root = document.documentElement;
+      root.lang = resolved;
+      root.setAttribute('data-locale', resolved);
+
+      if (cfg.persist) {
+        localStorage.setItem(storageKey, resolved);
+      }
+    } catch (e) {
+      const root = document.documentElement;
+      root.lang = 'en';
+      root.setAttribute('data-locale', 'en');
+    }
+  0:{"P":null,"b":"P3nZWmcbcyf-8feLCfRv9","p":"","c":["","cv",""],"i":false,"f":[[["",{"children":[["slug","cv","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/1323167429cc407e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"scroll-smooth","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","href":"/favicon.svg","type":"image/svg+xml"}],["$","link",null,{"rel":"dns-prefetch","href":"https://jialeliu.com"}],["$","link",null,{"rel":"preconnect","href":"https://jialeliu.com","crossOrigin":""}],["$","link",null,{"rel":"preload","as":"font","type":"font/woff2","href":"https://jialeliu.com/fonts/georgiab.woff2","crossOrigin":""}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n              try {\n                const theme = localStorage.getItem('theme-storage');\n                const parsed = theme ? JSON.parse(theme) : null;\n                const setting = parsed?.state?.theme || 'system';\n                const prefersDark = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;\n                const effective = setting === 'dark' ? 'dark' : (setting === 'light' ? 'light' : (prefersDark ? 'dark' : 'light'));\n                var root = document.documentElement;\n                root.classList.add(effective);\n                root.setAttribute('data-theme', effective);\n              } catch (e) {\n                var root = document.documentElement;\n                root.classList.add('light');\n                root.setAttribute('data-theme', 'light');\n              }\n            "}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"className":"font-sans antialiased","children":["$","$L3",null,{"children":["$","$L4",null,{"config":{"enabled":true,"locales":["zh","en"],"defaultLocale":"en","mode":"auto","fixedLocale":"en","persist":true,"switcher":true,"labels":{"zh":"中文","en":"English"}},"children":[["$","$L5",null,{"items":[{"title":"About","type":"page","target":"about","href":"/"},{"title":"Publications","type":"page","target":"publications","href":"/publications"},{"title":"Education","type":"page","target":"education","href":"/education"},{"title":"Projects","type":"page","target":"projects","href":"/projects"},{"title":"Experience","type":"page","target":"teaching","href":"/teaching"},{"title":"Awards","type":"page","target":"awards","href":"/awards"},{"title":"CV","type":"page","target":"cv","href":"/cv"}],"siteTitle":"Han Jiang","enableOnePageMode":false,"i18n":"$0:f:0:1:1:props:children:1:props:children:1:props:children:props:children:props:config","itemsByLocale":{"zh":[{"title":"关于我","type":"page","target":"about","href":"/"},{"title":"论文","type":"page","target":"publications","href":"/publications"},{"title":"教育","type":"page","target":"education","href":"/education"},{"title":"项目","type":"page","target":"projects","href":"/projects"},{"title":"经历","type":"page","target":"teaching","href":"/teaching"},{"title":"奖项","type":"page","target":"awards","href":"/awards"},{"title":"简历","type":"page","target":"cv","href":"/cv"}],"en":[{"title":"About","type":"page","target":"about","href":"/"},{"title":"Publications","type":"page","target":"publications","href":"/publications"},{"title":"Education","type":"page","target":"education","href":"/education"},{"title":"Projects","type":"page","target":"projects","href":"/projects"},{"title":"Experience","type":"page","target":"teaching","href":"/teaching"},{"title":"Awards","type":"page","target":"awards","href":"/awards"},{"title":"CV","type":"page","target":"cv","href":"/cv"}]},"siteTitleByLocale":{"zh":"姜涵","en":"Han Jiang"}}],["$","main",null,{"className":"min-h-screen pt-16 lg:pt-20","children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L8",null,{"lastUpdated":"April 20, 2026","lastUpdatedByLocale":{"zh":"2026年4月20日","en":"April 20, 2026"},"defaultLocale":"en"}]]}]}]}]]}]]}],{"children":[["slug","cv","d"],["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L9",["$","$La",null,{"children":"$Lb"}],null,["$","$Lc",null,{"children":["$Ld","$Le",["$","$Lf",null,{"promise":"$@10"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","mSynv1Uab8jMwa3mS3dws",{"children":[["$","$L11",null,{"children":"$L12"}],null]}],null]}],false]],"m":"$undefined","G":["$13","$undefined"],"s":false,"S":true}
+14:"$Sreact.suspense"
+15:I[4911,[],"AsyncMetadata"]
+17:I[2382,["461","static/chunks/461-a9a5d7b05a71d978.js","178","static/chunks/178-595a94b9af1e67b5.js","748","static/chunks/748-abdcac66b902b175.js","182","static/chunks/app/%5Bslug%5D/page-00f8ff94f4a0a2c3.js"],"default"]
+b:["$","$14",null,{"fallback":null,"children":["$","$L15",null,{"promise":"$@16"}]}]
+18:T10dd,## 教育背景
+
+**根特大学**，比利时，心理与教育科学学院  
+*教育科学项目交换生，2026年2月 - 至今*
+
+**北京师范大学**，中国，教育学部教育技术学院  
+*硕士研究生，互联网教育专业，2024年9月 - 至今*
+- GPA: 90.88/100
+- 导师：张婧婧教授
+
+**北京师范大学**，中国，教育学部教育技术学院  
+*本科，教育技术专业，辅修心理学，2020年9月 - 2024年7月*
+- GPA: 90.12/100
+- 推免排名 2/30
+
+## 研究兴趣
+
+- 学习分析
+- 在线学习交互机制
+- 纵向学习行为数据分析
+- 人工智能教育应用
+- 大语言模型教育应用
+
+## 学术发表
+
+1. Zhang J., **Jiang H.**, Huang Y. & Ma N. Exploring online feedback: Semantic and behavioral insights from a large-scale blended course in higher education. *Computers & Education*, 250, 105622, 2026. doi: 10.1016/j.compedu.2026.105622. SSCI, Q1 TOP，学生一作。
+2. 张婧婧，黄一橙，**姜涵**，吴静。从异步到“准”同步：规模化混合式通识课程中师生在线行为挖掘与特征发现。*中国电化教育*, 2025(07): 86-96。CSSCI，学生二作。
+3. **Jiang H.** & Zhang J. Understanding Learners' Online Interactions Across MOOC Reruns: Insights from Longitudinal Analytics. L@S 2026, Seoul, South Korea. EI 索引，已接收，一作。
+4. **Jiang H.**, Kou Y. & Zhang J. Supporting Knowledge Generation in Large-Scale Online Courses: Semantic Network Approach. ICETC 2025, Barcelona, Spain. EI 索引，一作。
+5. Xiang M., Zhang J., Saqr M., **Jiang H.** & Liu W. Capturing The Temporal Dynamics of Learner Interactions In MOOCs: A Comprehensive Approach With Longitudinal And Inferential Network Analysis. LAK 2025, Tokyo, Japan. doi: 10.1145/3706468.3706506. EI 索引，学生二作。
+
+## 研究项目
+
+**规模化混合式课程中的在线反馈研究**  
+*2024 - 2025*
+- 以一门覆盖 1,370 名本科生与 40 位教师的校级混合式课程为对象，分析教师反馈实践。
+- 结合内容分析、行为序列挖掘与聚类、过程图等方法，从语义和行为两个层面建模教师在线反馈。
+
+**MOOC 中学习者多重角色建构与动态交互**
+- 基于同一课程两年纵向 MOOC 数据，研究制度身份、人口学身份与在线涌现身份对学习者交互的影响。
+- 使用轨迹聚类、行为序列挖掘与纵向推断网络模型。
+
+**大型在线课程中的知识生成支持**
+- 提出基于知识生成原则的教学设计框架。
+- 对 4,294 条讨论帖和回复、约 30 万字文本进行语义网络分析。
+
+**本土化教学案例生成中大语言模型的文化倾向**
+- 评估中西方主流大语言模型在教学案例本土化中的文化对齐情况。
+- 结合调查评估、教学案例本土化实验、定量文本分析与质性话语分析。
+
+## 实践经历
+
+**Cornell University, Civic Ecology Lab**，Learning Support Assistant  
+*2024年3月 - 至今*
+- 为 10 余门 MOOC 中 1,000 余名成人学习者提供学习支持服务。
+- 协调学习者参与、提供平台技术支持，并分析 30,000 余条讨论评论。
+
+**北京师范大学**，课程团队成员  
+*2023年9月 - 至今*
+- 参与校级规模化混合式课程的设计与实施，课程累计覆盖 21,000 余名学生和 400 余位教师。
+- 支持学习促进、教学实施、平台运行，并参与 300 余万条 LMS 日志记录分析。
+
+**北京市海淀区教育招生与考试中心**，实习生  
+*2025年5月 - 12月*
+- 负责高考数据统计与分析。
+
+**北京师范大学附属中学**，教学实习生  
+*2023年9月 - 11月*
+- 讲授信息技术课程，内容包括算法与程序设计基础。
+- 因教学表现获评优秀教学实习生。
+
+## 荣誉奖励
+
+- 研究生学业一等奖学金，北京师范大学，2025
+- 北京师范大学三好学生，2025
+- 国家奖学金，中华人民共和国教育部，2023
+- 北京师范大学全球胜任力训练营优秀营员，2023
+
+## 相关课程
+
+- 教育学原理（99）
+- 教育统计学（98）
+- 教育测量与评价（98）
+- 学习科学（97）
+- 教学系统设计（95）
+- 质性研究方法（94）
+
+## 技能
+
+- **编程：** Python, R
+- **研究方法：** 学习分析、行为序列挖掘、语义网络分析、纵向网络分析、定量文本分析
+19:T130d,## Education
+
+**Ghent University**, Faculty of Psychology and Educational Sciences, Belgium  
+*Exchange Student, Exchange Programme in Educational Sciences, Feb 2026 - Present*
+
+**Beijing Normal University**, Faculty of Education, China  
+*M.Ed. in Internet Education, Sept 2024 - Present*
+- GPA: 90.88/100
+- Supervisor: Prof. Jingjing Zhang
+
+**Beijing Normal University**, Faculty of Education, China  
+*B.Ed. in Educational Technology, Minor in Psychology, Sept 2020 - July 2024*
+- GPA: 90.12/100
+- Recommended for postgraduate admission, ranked 2/30
+
+## Research Interests
+
+- Learning analytics
+- Online learning interaction mechanisms
+- Longitudinal trace data analysis
+- Artificial Intelligence in Education
+- LLMs in education
+
+## Publications
+
+1. Zhang J., **Jiang H.**, Huang Y. & Ma N. Exploring online feedback: Semantic and behavioral insights from a large-scale blended course in higher education. *Computers & Education*, 250, 105622, 2026. doi: 10.1016/j.compedu.2026.105622. SSCI, Q1 TOP.
+2. Zhang J., Huang Y., **Jiang H.** & Wu J. From Asynchronous to Quasi-Synchronous: Mining Teacher-Student Online Behaviors in Large-Scale Blended General Education Courses. *China Educational Technology*, 2025(07), 86-96. CSSCI.
+3. **Jiang H.** & Zhang J. Understanding Learners' Online Interactions Across MOOC Reruns: Insights from Longitudinal Analytics. L@S 2026, Seoul, South Korea. EI indexed, accepted.
+4. **Jiang H.**, Kou Y. & Zhang J. Supporting Knowledge Generation in Large-Scale Online Courses: Semantic Network Approach. ICETC 2025, Barcelona, Spain. EI indexed.
+5. Xiang M., Zhang J., Saqr M., **Jiang H.** & Liu W. Capturing The Temporal Dynamics of Learner Interactions In MOOCs: A Comprehensive Approach With Longitudinal And Inferential Network Analysis. LAK 2025, Tokyo, Japan. doi: 10.1145/3706468.3706506. EI indexed.
+
+## Research Projects
+
+**Exploring Online Feedback in a Large-Scale Blended Course**  
+*2024 - 2025*
+- Examined instructor feedback practices in a university-wide blended course involving 1,370 undergraduate students and 40 instructors.
+- Integrated content analysis, behavioral sequence mining and clustering, and process mapping to model feedback at semantic and behavioral levels.
+
+**Learners' Multi-Role Construction and Dynamic Interaction in MOOCs**
+- Used two-year longitudinal MOOC data to investigate institutional identity, demographic identity, and emergent online identity in learner interactions.
+- Applied trajectory clustering, behavioral sequence mining, and longitudinal inferential network modeling.
+
+**Supporting Knowledge Generation in Large-Scale Online Courses**
+- Proposed a knowledge-generation-oriented instructional design framework.
+- Used semantic network analysis on 4,294 discussion posts and replies, approximately 300,000 words.
+
+**Cultural Tendencies of Large Language Models in Localized Instructional Case Generation**
+- Evaluates cultural alignment of Chinese and Western LLMs in instructional case localization.
+- Combines survey-based assessment, instructional case localization experiments, quantitative text analysis, and qualitative discourse analysis.
+
+## Experience
+
+**Cornell University, Civic Ecology Lab**, Learning Support Assistant  
+*Mar 2024 - Present*
+- Provided learning support services for adult learners in 10+ MOOCs with 1,000+ learners.
+- Coordinated learner engagement, delivered platform support, and analyzed over 30,000 discussion comments.
+
+**Beijing Normal University**, Course Team Member  
+*Sept 2023 - Present*
+- Participated in design and implementation of university-level large-scale blended courses with 21,000+ cumulative enrollments and 400+ instructors.
+- Supported learning facilitation, instructional delivery, platform operations, and analysis of 3+ million LMS log records.
+
+**Beijing Haidian District Education Examinations Center**, Intern  
+*May - Dec 2025*
+- Conducted Gaokao data statistics and analysis.
+
+**Beijing Normal University Affiliated High School**, Teaching Intern  
+*Sept - Nov 2023*
+- Taught Information Technology courses on algorithms and programming fundamentals.
+- Awarded Outstanding Teaching Intern.
+
+## Awards & Honors
+
+- First-Class Academic Scholarship for Graduate Students, Beijing Normal University, 2025
+- Merit Student, Beijing Normal University, 2025
+- National Scholarship, Ministry of Education of the People's Republic of China, 2023
+- Outstanding Participant, BNU Global Competence Training Camp, 2023
+
+## Relevant Courses
+
+- Foundations of Education (99)
+- Educational Statistics (98)
+- Educational Measurement and Evaluation (98)
+- Learning Sciences (97)
+- Instructional Systems Design (95)
+- Qualitative Research Methods (94)
+
+## Skills
+
+- **Programming:** Python, R
+- **Methods:** Learning analytics, behavioral sequence mining, semantic network analysis, longitudinal network analysis, quantitative text analysis
+9:["$","$L17",null,{"dataByLocale":{"zh":{"type":"text","config":{"type":"text","title":"简历","source":"cv.md"},"content":"$18"},"en":{"type":"text","config":{"type":"text","title":"CV","source":"cv.md"},"content":"$19"}},"defaultLocale":"en"}]
+e:null
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+d:null
+16:{"metadata":[["$","title","0",{"children":"CV | Han Jiang"}],["$","meta","1",{"name":"author","content":"Han Jiang"}],["$","meta","2",{"name":"keywords","content":"Han Jiang,PhD,Research,Beijing Normal University"}],["$","meta","3",{"name":"creator","content":"Han Jiang"}],["$","meta","4",{"name":"publisher","content":"Han Jiang"}],["$","meta","5",{"property":"og:title","content":"Han Jiang"}],["$","meta","6",{"property":"og:description","content":"Personal academic website of Han Jiang, M.Ed. student in Internet Education at Beijing Normal University."}],["$","meta","7",{"property":"og:site_name","content":"Han Jiang's Academic Website"}],["$","meta","8",{"property":"og:locale","content":"en_US"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"Han Jiang"}],["$","meta","12",{"name":"twitter:description","content":"Personal academic website of Han Jiang, M.Ed. student in Internet Education at Beijing Normal University."}],["$","link","13",{"rel":"icon","href":"/favicon.svg"}]],"error":null,"digest":"$undefined"}
+10:{"metadata":"$16:metadata","error":null,"digest":"$undefined"}
